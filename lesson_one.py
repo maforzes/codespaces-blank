@@ -8,3 +8,9 @@ TempC = float(input("Вы измерили температуру?"))
 TempF = TempC*9/5+32 
 
 print (f"{Name}, Ваш ИМТ= {IMT:.1f}. А температура = {TempF:.1f}. ")
+if 18.5 <= IMT < 25: 
+    print ("Нормальный ИМТ")
+elif IMT < 18.5: 
+    print ("дефицит массы")
+else :
+    print("лох толстый")
