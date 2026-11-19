@@ -1,0 +1,34 @@
+import json
+filename = "registry.json"
+
+try:
+    with open(filename, "r", encoding="utf-8") as file:
+        patients = json.load(file)
+except FileNotFoundError:
+    patients = []
+
+while True:
+    name = input("ИМЯ (Enter — конец): ")
+
+    if name == "":
+        break
+
+    try:
+        age = int(input("Возраст: "))
+    except ValueError:
+        print("Ошибка! Возраст должен быть числом")
+        continue
+
+    patient_dict = {
+        "name": name,
+        "age": age
+    }
+
+    patients.append(patient_dict)
+    print("Пациент добавлен")
+
+with open(filename, "w", encoding="utf-8") as file:
+    json.dump(patients, file, ensure_ascii=False, indent=4)
+
+
+print(f"В регистратуре {len(patients)} пациентов")
