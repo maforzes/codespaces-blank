@@ -1,0 +1,12 @@
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Виртуальные окружения Python
+.venv/
+venv/
+
+# Секретные настройки
+.env
+.env.*
+!.env.example
