@@ -1,1 +1,1 @@
-This is my path to Python programming. im only learning so excuse my mistakes! <3
+my path to learning python. 
